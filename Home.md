@@ -38,7 +38,7 @@ Planificación (horas de estudio y dedicación).
 
 
 Prototipo del portfolio en FIGMA.
-https://www.figma.com/file/NHXx8yqYhTOA4SFG4jDOdo/Portfolio-Argentina-Programa?node-id=0%3A1
+https://www.figma.com/file/NHXx8yqYhTOA4SFG4jDOdo/Portfolio-Argentina-Programa?node-id=1%3A2
 
 
 Objetivo 4: (GITHUB) Crear el repositorio en GitHub y subir el prototipo a la wiki.
