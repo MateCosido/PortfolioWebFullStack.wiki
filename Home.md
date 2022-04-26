@@ -31,14 +31,11 @@ Botón para eliminar: Que permita eliminar algún elemento de alguna sección.
 Funciones adicionales: De ser posible integrar funcionalidades interesantes como "Drag and Drop", que te permitirá cambiar el orden de los elementos sin tener que eliminarlos.
 
 Planificación (horas de estudio y dedicación).
-
-
-
+Horas de estudio a dedicar: 4hs por día de lunes a viernes. 
+Sábados y Domingo: Poner en práctica lo aprendido y aplicarlo al Porfolio.
+Objetivos: Cumplidos.
 
 
 
 Prototipo del portfolio en FIGMA.
 https://www.figma.com/file/NHXx8yqYhTOA4SFG4jDOdo/Portfolio-Argentina-Programa?node-id=1%3A2
-
-
-Objetivo 4: (GITHUB) Crear el repositorio en GitHub y subir el prototipo a la wiki.
